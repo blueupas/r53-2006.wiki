@@ -9,3 +9,4 @@ TE99808
 
 * 참고할만한 블로그
   - http://kingspeed.tistory.com/category/%EC%9E%90%EB%8F%99%EC%B0%A8%20DIY
+  - http://r53grey.tistory.com
